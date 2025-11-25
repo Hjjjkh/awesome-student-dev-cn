@@ -1,0 +1,19 @@
+# lychee 配置：忽略易误报站点，放宽部分状态码
+verbose = true
+max_concurrency = 5
+timeout = 20
+retry_wait_time = 2
+max_retries = 2
+user_agent = "Mozilla/5.0 (compatible; AwesomeStudentDevLinkChecker/1.0; +https://github.com/Hjjjkh/awesome-student-dev-cn)"
+
+# 忽略部分站点（登录墙/反机器人/频繁 403/429）
+exclude = [
+  "https://leetcode.cn/*",
+  "https://codeforces.com/*",
+  "https://www.kaggle.com/*",
+  "https://pdos.csail.mit.edu/*"
+]
+
+# 接受的 HTTP 状态码（避免将 403/429 视为失败）
+accept = { status = [200, 203, 206, 301, 302, 307, 308, 403, 429] }
+

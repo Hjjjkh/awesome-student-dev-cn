@@ -1,0 +1,23 @@
+name: Lint Awesome List
+
+on:
+  pull_request:
+    paths:
+      - README.md
+  push:
+    branches: [ main ]
+    paths:
+      - README.md
+
+jobs:
+  awesome_lint:
+    runs-on: ubuntu-latest
+    continue-on-error: true # 初期不阻塞合并，便于快速迭代
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: Run awesome-lint
+        run: npx awesome-lint
+

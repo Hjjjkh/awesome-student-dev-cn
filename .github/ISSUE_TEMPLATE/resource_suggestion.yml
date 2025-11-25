@@ -1,0 +1,48 @@
+name: 资源推荐
+description: 推荐一个对学生有价值的资源
+labels: [enhancement, resource]
+title: "资源推荐：<在此填写名称>"
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      description: 资源原名（中/英文均可）
+      placeholder: 例如：Hello 算法
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 链接
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 一句话简述
+      description: 突出“对学生的具体价值”，≤ 120 字
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: 适用人群/难度
+      placeholder: 入门/进阶/高阶（可加“英文/付费”提示）
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: 标签（≤3）
+      placeholder: 例如：算法, 可视化, 课程
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 可选：社区认可/使用证据
+      description: Star 数、活跃度、课程作业链接、教程示例等
+    validations:
+      required: false

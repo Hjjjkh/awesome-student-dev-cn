@@ -1,0 +1,33 @@
+name: 死链反馈
+description: 报告链接无法访问或失效
+labels: [bug, deadlink]
+title: "死链：<在此填写条目名称>"
+body:
+  - type: input
+    id: section
+    attributes:
+      label: 所在分类/小节
+      placeholder: 例如：算法与刷题
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: 条目名称
+      placeholder: 例如：Hello 算法
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 失效链接
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详情
+      description: 拟议修复链接（如有）、地区/网络环境、错误信息截图等
+    validations:
+      required: false

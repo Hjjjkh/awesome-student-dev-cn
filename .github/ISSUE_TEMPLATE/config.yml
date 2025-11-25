@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 一般讨论 / 想法 / 求推荐
+    url: https://github.com/Hjjjkh/awesome-student-dev-cn/discussions
+    about: 不确定是否应提交 Issue？欢迎先在 Discussions 交流。
