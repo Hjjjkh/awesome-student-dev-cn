@@ -24,3 +24,4 @@
 - [fast.ai](https://www.fast.ai/) - 实践导向深度学习
 - [吴恩达 Machine Learning](https://www.coursera.org/learn/machine-learning) - 经典 ML 入门
 - [Dive into Deep Learning (d2l)](https://d2l.ai/) - 动手学深度学习
+- [BotsTest](https://botstest.com/) — 在学习机器学习基础后，按任务查找机器人学习模型、数据集和评测基准，或查看具身智能学习路线 — 进阶 — 导航, AI
