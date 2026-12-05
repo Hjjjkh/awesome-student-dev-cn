@@ -105,6 +105,7 @@
 - 提示工程与用法
   - [Prompting Guide（中文）](https://www.promptingguide.ai/zh) - 提示工程指南 - 入门/进阶 - AI, 提示
   - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - 最佳实践与示例 - 进阶/英文 - AI, 实践
+  - [MCPX Windows 实践教程](https://anagnoraxis.com/builds/mcpx-web-local-windows/) — 免费图文教程，学习远程 MCP 的权限、哈希更新与回读验收；软件属 opentokenz，Anagnoraxis 提供第三方实践，AI 深度参与。仅文内历史环境已测，账号与网络成本另计 — 进阶 — AI, 实践, 工具
 - 开发框架
   - [LangChain 中文](https://python.langchain.com.cn/) - LLM 应用框架 - 进阶 - 框架
   - [LlamaIndex](https://www.llamaindex.ai/) - 知识库与检索 - 进阶/英文 - 框架
